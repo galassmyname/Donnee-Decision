@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Données & Décisions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <img src="log.png" alt="Logo Mon Entreprise" class="logo">
+    <h1>
+        <span style="color:#59C6DB;">DONNEES</span> 
+        <span style="color: black;"> & </span> 
+        <span style="color: #295C95;">DECISIONS</span>
+    </h1>
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#services">Nos Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Section Accueil -->
+<section id="accueil">
+    <div class="accueil-content">
+        <h2 class="titre-bienvenue">Bienvenue sur notre site</h2>
+        <p class="sous-titre">Découvrez nos services et notre expertise pour booster votre stratégie décisionnelle.</p>
+        <div class="cta-button-container">
+            <a href="#services" class="cta-button">Découvrez nos services</a>
+        </div>
+    </div>
+
+    <!-- Diaporama -->
+    <div class="slideshow-container">
+        <div class="slide fade">
+            <img src="1.jpg" alt="Image 1">
+        </div>
+        <div class="slide fade">
+            <img src="2.jpg" alt="Image 2">
+        </div>
+        <div class="slide fade">
+            <img src="3.jpg" alt="Image 3">
+        </div>
+        <div class="slide fade">
+            <img src="4.jpg" alt="Image 4">
+        </div>
+        <div class="slide fade">
+            <img src="5.jpg" alt="Image 5">
+        </div>
+    </div>
+</section>
+
+<!-- Section Nos Services -->
+<section id="services">
+    <h2>Nos Services</h2>
+    <div class="services-container">
+        <div class="service-item">
+            <h3>Consultation en Data</h3>
+            <p>Analysez vos données avec nos experts pour des décisions stratégiques basées sur des données solides.</p>
+        </div>
+        <div class="service-item">
+            <h3>Formation Data</h3>
+            <p>Formez vos équipes avec nos outils et méthodes avancées pour maîtriser les enjeux de la data.</p>
+        </div>
+        <div class="service-item">
+            <h3>Solutions Personnalisées</h3>
+            <p>Nous créons des solutions adaptées à vos besoins spécifiques en matière de données.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Section À propos -->
+<section id="apropos">
+    <h2>À propos de nous</h2>
+    <p>Aujourd'hui, une quantité incroyable de données est générée chaque jour et l'analyse de ces données est devenue essentielle pour prendre des décisions éclairées. Chez Données et Décisions, nous proposons des services de collecte et d'analyse de données pour vous aider à comprendre vos données et à en tirer des conclusions pertinentes. Nous sommes des experts dans l'utilisation d'outils et de techniques d'analyse de données avancés. Nous offrons également des formations pour vous aider à comprendre et maîtriser les outils et les techniques de collecte et d'analyse de données, afin que vous puissiez maximiser la valeur de vos données et prendre des décisions stratégiques mieux informées. Que vous soyez une petite ou une grande entreprise, nous sommes là pour vous aider. Contactez-nous dès aujourd'hui pour découvrir comment nous pouvons vous aider à rester compétitif dans un monde en constante évolution.</p>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <h2>Contactez-nous</h2>
+    <p>📍 Adresse : Dakar, Sénégal</p>
+    <p>📞 Téléphone : <a href="tel:+221777109588">+221 77 710 95 88</a></p>
+    <p>✉ Email : <a href="mailto:samadesignbi@gmail.com">contact@donneesdecisions.com</a></p>
+
+    <form action="traitement.php" method="post">
+        <input type="text" name="nom" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre email" required>
+        <textarea name="message" placeholder="Votre message" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</footer>
+
+<!-- Chargement du script -->
+<script src="scrypt.js"></script>
+
+</body>
+</html>
